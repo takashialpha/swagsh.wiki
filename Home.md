@@ -35,3 +35,7 @@ This project is licensed under the Apache-2.0 License. See the [LICENSE](https:/
 - [`shell-words`](https://github.com/mitsuhiko/shell-words) for shell-like word splitting
 - `libc`, `ctrlc`, `lazy_static`, and other libraries that make this possible.
 
+
+***
+
+core-shell wiki 0.1.0 from core-shell 0.1.0
