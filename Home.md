@@ -38,4 +38,4 @@ This project is licensed under the Apache-2.0 License. See the [LICENSE](https:/
 
 ***
 
-core-shell wiki 0.2.0 from core-shell 0.2.0
+core-shell wiki 0.3.0 from core-shell 0.3.0
