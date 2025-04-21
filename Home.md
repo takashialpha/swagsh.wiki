@@ -18,13 +18,13 @@ This is a lightweight, fast shell written in Rust, designed to be as compatible 
 
 ## Installation
 
-To install Core Shell, follow the instructions in the [README](https://github.com/yourusername/core-shell#installation).
+To install Core Shell, follow the instructions in the [README](https://github.com/takashialpha/core-shell#installation).
 
 ---
 
 ## License
 
-This project is licensed under the MIT License. See the [LICENSE](https://github.com/yourusername/core-shell/blob/main/LICENSE) file for details.
+This project is licensed under the Apache-2.0 License. See the [LICENSE](https://github.com/takashialpha/core-shell/blob/main/LICENSE) file for details.
 
 ---
 
