@@ -53,4 +53,4 @@ All tests were done with:
 
 ## Conclusion
 
-`core-shell` offers excellent performance with extremely fast startup times and minimal overhead, making it ideal for environments that require efficiency and responsiveness. It is especially competitive when compared to traditional shells like `bash`, `zsh`, and `fish`. For systems with limited resources, or those that require ultra-fast execution, `core-shell` stands out as a lightweight alternative.
+`core-shell` offers excellent performance with extremely fast startup times and minimal overhead, making it ideal for environments that require efficiency and responsiveness. It is especially competitive when compared to traditional shells like `bash`, `zsh`, and `fish`. For systems with limited resources, or those that require ultra-fast execution, `core-shell` stands out as a fast and lightweight alternative without sacrificing usability.
