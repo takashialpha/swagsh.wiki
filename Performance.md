@@ -45,9 +45,9 @@ All tests were done with:
 
 - **Core-shell** outperforms all shells except `dash` in both startup and echo execution time. 
 - It is consistently **+40% faster** than `bash` and `zsh` in terms of startup time
-- The startup time for `core-shell` is on par with `dash`, making it a strong candidate for `/bin/sh`, Additionally, core-shell is more modern, memory-safe, and comes with a wider range of features, making it a compelling choice for more robust and secure scripting environments.
+- The startup time for `core-shell` is on par with `dash`, making it a strong candidate for `/bin/sh`, Additionally, core-shell is more **modern, memory-safe**, and comes with a wider range of features, making it a compelling choice for more robust and secure scripting environments.
 - Compared to interactive shells like `bash`, `zsh`, and `fish`, **core-shell** is **significantly faster**, making it a viable choice for systems requiring speed and low overhead, like embed systems or conteiners.
-- **Core-shell** is much faster then `fish` across the 2 tests, taking 195x less time (!) for startup and echo operations.
+- **Core-shell** is much faster then `fish` across the 2 tests, **taking 195x less time** (!) for startup and echo operations.
 
 ---
 
