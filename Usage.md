@@ -59,3 +59,26 @@ core-shell /path/to/script.sh
   ```sh
   core-shell --license
   ```
+
+## Configuration/History File (.coresh)
+Located in ~/.coresh, it should look like this by default:
+
+```toml
+[config]
+save_history = true
+max_history = 32
+
+[history]
+lines = []
+```
+**save_history**: bool
+2 possible values, `true` or `false`, it decides if coreshell 
+is going to save history or not.
+
+**max_history**: usize
+it defines the maximum number of lines it can store. a valid value is from 0 to 
+`18446744073709551615` or `4294967295`, depending if your cpu is 32 or 64 bit. 
+
+> Any typo that turns it into a invalid toml file, or mismatch types, resets the file.
+
+***
