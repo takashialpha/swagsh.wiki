@@ -59,5 +59,3 @@ core-shell /path/to/script.sh
   ```sh
   core-shell --license
   ```
-
-```
