@@ -3,6 +3,7 @@
 This page presents a basic performance comparison between `core-shell` and other common Unix shells.
 
 > ⚠️ These benchmarks are informal and intended for general comparison only.  
+> Performance MAY and SHOULD variate depending on infinite factors. 
 > Tested on: Arch, Ryzen 5, NVME SSD, Rust 1.86 (release build)
 
 ---
