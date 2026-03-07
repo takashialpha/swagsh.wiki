@@ -1,6 +1,5 @@
-# Core Shell
-
-**A fast, POSIX-like shell written in Rust.**
+# swagsh
+****
 
 This is a lightweight, fast shell written in Rust, designed to be as compatible with POSIX as possible, and ideal for scenarios where a small and efficient `/bin/sh` alternative is needed. It implements interactive shell features, command execution, and support for shell scripts.
 
@@ -18,24 +17,10 @@ This is a lightweight, fast shell written in Rust, designed to be as compatible 
 
 ## Installation
 
-To install Core Shell, follow the instructions in the [README](https://github.com/takashialpha/core-shell#installation).
+To install swagsh, follow the instructions in the [README](https://github.com/takashialpha/core-shell#installation).
 
 ---
 
 ## License
 
 This project is licensed under the Apache-2.0 License. See the [LICENSE](https://github.com/takashialpha/core-shell/blob/main/LICENSE) file for details.
-
----
-
-## Credits
-
-- [`clap`](https://github.com/clap-rs/clap) for command-line argument parsing
-- [`rustyline`](https://github.com/kkawakam/rustyline) for line editing
-- [`shell-words`](https://github.com/mitsuhiko/shell-words) for shell-like word splitting
-- `libc`, `ctrlc`, `lazy_static`, `atty`, and other libraries that make this possible.
-
-
-***
-
-core-shell wiki 0.3.0 from core-shell 0.3.0
