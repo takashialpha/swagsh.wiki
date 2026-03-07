@@ -1,6 +1,6 @@
-# Contributing to the **Core shell**
+# Contributing to the **Swagsh shell**
 
-Thank you for considering contributing to the **Core shell**! We welcome contributions to improve the project, fix bugs, and enhance functionality. Before getting started, please read this guide to ensure your contributions align with the project's goals.
+Thank you for considering contributing to the **Swagsh shell**! We welcome contributions to improve the project, fix bugs, and enhance functionality. Before getting started, please read this guide to ensure your contributions align with the project's goals.
 
 ## How to Contribute
 
@@ -13,8 +13,8 @@ Start by forking the repository to your own GitHub account. You can do this by c
 Once you have forked the repository, clone it to your local machine:
 
 ```sh
-git clone https://github.com/your-username/core-shell.git
-cd core-shell
+git clone https://github.com/your-username/swagsh.git
+cd swagsh
 ```
 
 ### 3. Create a New Branch
@@ -29,11 +29,12 @@ git checkout -b feature/your-feature-name
 
 Now you can make your changes! Please ensure that your code follows the style guidelines of the project:
 
-- Keep the code clean, modular, and well-structured.
-- Ensure your changes are covered by tests, or add tests where applicable.
-- Update the documentation if you add new features or change behavior.
+* Keep the code clean, modular, and well-structured.
+* Ensure your changes are covered by tests, or add tests where applicable.
+* Update the documentation if you add new features or change behavior.
 
 ### 5. Run Tests
+
 If you’re adding or modifying code that interacts with other parts of the system, it’s important to run all tests to ensure your changes don’t break anything.
 
 ### 6. Format and Lint Code
@@ -64,21 +65,21 @@ git push origin feature/your-feature-name
 
 ### 9. Submit a Pull Request
 
-Go to the GitHub page for your forked repository and click "Compare & pull request." Provide a description of your changes and submit the pull request to the main repository.
+Go to the GitHub page for your forked repository and click **"Compare & pull request."** Provide a description of your changes and submit the pull request to the main repository.
 
 ---
 
 ## Code Guidelines
 
-- **Modular Code:** Organize the code into logical modules and keep the codebase maintainable.
-- **Error Handling:** Use Rust's error handling mechanisms, such as `Result` and `Option`, appropriately.
-- **Documentation:** Ensure that functions and modules are well-documented. If your change introduces new functionality, update or add relevant documentation.
+* **Modular Code:** Organize the code into logical modules and keep the codebase maintainable.
+* **Error Handling:** Use Rust's error handling mechanisms, such as `Result` and `Option`, appropriately.
+* **Documentation:** Ensure that functions and modules are well-documented. If your change introduces new functionality, update or add relevant documentation.
 
 ---
 
 ## Code of Conduct
 
-By participating in this project, you agree create a welcoming environment for all contributors.
+By participating in this project, you agree to create a welcoming environment for all contributors.
 
 ---
 
@@ -90,4 +91,6 @@ If you encounter any bugs or have suggestions for improvements, please open an i
 
 ## Thank You!
 
-Your contributions help make **Core Shell** better, and we appreciate your time and effort. Happy coding!
+Your contributions help make **Swagsh** better, and we appreciate your time and effort. Happy coding.
+
+---
