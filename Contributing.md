@@ -30,14 +30,9 @@ git checkout -b feature/your-feature-name
 Now you can make your changes! Please ensure that your code follows the style guidelines of the project:
 
 * Keep the code clean, modular, and well-structured.
-* Ensure your changes are covered by tests, or add tests where applicable.
 * Update the documentation if you add new features or change behavior.
 
-### 5. Run Tests
-
-If you’re adding or modifying code that interacts with other parts of the system, it’s important to run all tests to ensure your changes don’t break anything.
-
-### 6. Format and Lint Code
+### 5. Format and Lint Code
 
 To maintain code quality, format and lint your code using the Rust tools:
 
@@ -46,7 +41,7 @@ cargo fmt
 cargo clippy
 ```
 
-### 7. Commit Your Changes
+### 6. Commit Your Changes
 
 Once your changes are ready, commit them with a clear and concise message:
 
@@ -55,7 +50,7 @@ git add .
 git commit -m "Add new feature or fix bug"
 ```
 
-### 8. Push Changes
+### 7. Push Changes
 
 Push your changes to your forked repository:
 
@@ -63,7 +58,7 @@ Push your changes to your forked repository:
 git push origin feature/your-feature-name
 ```
 
-### 9. Submit a Pull Request
+### 8. Submit a Pull Request
 
 Go to the GitHub page for your forked repository and click **"Compare & pull request."** Provide a description of your changes and submit the pull request to the main repository.
 
@@ -72,7 +67,7 @@ Go to the GitHub page for your forked repository and click **"Compare & pull req
 ## Code Guidelines
 
 * **Modular Code:** Organize the code into logical modules and keep the codebase maintainable.
-* **Error Handling:** Use Rust's error handling mechanisms, such as `Result` and `Option`, appropriately.
+* **Error Handling:** Use Anyhow
 * **Documentation:** Ensure that functions and modules are well-documented. If your change introduces new functionality, update or add relevant documentation.
 
 ---
