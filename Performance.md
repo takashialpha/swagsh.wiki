@@ -1,46 +1,6 @@
-<html><head></head><body><h1>Performance</h1>
-<p>swagsh is built for speed. This page documents benchmark methodology and results comparing swagsh against dash and bash.</p>
-<hr>
-<h2>Methodology</h2>
-<p>All benchmarks use <a href="https://github.com/sharkdp/hyperfine"><code>hyperfine</code></a> with <code>--warmup 50 --shell=none</code> to eliminate filesystem cache effects and shell startup amortisation. Each command is invoked as a standalone process via <code>-c</code> to measure total startup + execution cost.</p>
-<p><strong>System:</strong> Linux x86-64<br>
-<strong>Tool:</strong> hyperfine 1.x<br>
-<strong>Flags:</strong> <code>--warmup 50 --shell=none</code></p>
-<hr>
-<h2>Results</h2>
-<h3>Builtin commands (startup + execution)</h3>
+# Performance
+swagsh is built for speed. This page documents benchmark methodology and results comparing swagsh against dash and bash.</p>
 
-Command | swagsh | dash | bash | swagsh vs dash
--- | -- | -- | -- | --
-exit (startup floor) | ~605 µs | ~521 µs | ~1.01 ms | 1.16× slower
-: (no-op) | ~607 µs | ~521 µs | ~1.01 ms | 1.16× slower
-echo hello > /dev/null | ~616 µs | ~522 µs | ~1.03 ms | 1.18× slower
-x=1; echo $x > /dev/null | ~620 µs | ~517 µs | — | 1.20× slower
-
-
-<hr>
-<h2>Reproducing</h2>
-<pre><code class="language-bash">cargo build --release
-
-hyperfine --warmup 50 --shell=none \
-  'target/release/swagsh -c "exit"' \
-  'target/release/swagsh -c ":"' \
-  'target/release/swagsh -c "echo hello &gt; /dev/null"' \
-  'target/release/swagsh -c "x=1; echo $x &gt; /dev/null"' \
-  'target/release/swagsh -c "/bin/true"' \
-  'dash -c "exit"' \
-  'dash -c ":"' \
-  'dash -c "echo hello &gt; /dev/null"' \
-  'dash -c "x=1; echo \$x &gt; /dev/null"' \
-  'dash -c "/bin/true"' \
-  'bash -c "exit"' \
-  'bash -c ":"' \
-  'bash -c "echo hello &gt; /dev/null"'
-</code></pre></body></html># Performance
-
-swagsh is built for speed. This page documents benchmark methodology and results comparing swagsh against dash and bash.
-
----
 
 ## Methodology
 
@@ -93,9 +53,9 @@ swagsh is **~40% faster than bash** on all tested workloads, despite being a fra
 
 ---
 
-## Optimisations Applied
+## Optimizations Applied
 
-| Optimisation | Impact |
+| Optimization | Impact |
 |---|---|
 | Static sorted builtin dispatch (`binary_search`) | Eliminates `HashMap` construction per invocation |
 | `AHashMap` for environment variables | ~2× faster variable reads vs `std::HashMap` |
