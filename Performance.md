@@ -33,20 +33,6 @@ All benchmarks use [`[hyperfine](https://github.com/sharkdp/hyperfine)`](https:/
 
 ## Analysis
 
-### Builtin gap (~16–20% slower than dash)
-
-The gap between swagsh and dash on pure builtin operations is **irreducible** given the current architecture. It breaks down as:
-
-- **ELF loading + dynamic linker** — Rust binaries link against a larger set of shared libraries than dash's minimal C binary
-- **Rust runtime initialisation** — allocator setup, panic handler registration, thread-local storage
-- **`Env::from_process()`** — iterating all inherited environment variables into an `AHashMap` on every invocation
-
-None of these are addressable without rewriting in C or using `#![no_std]`. For interactive use the difference is imperceptible. For tight scripting loops, consider whether the operation is truly startup-bound.
-
-### External command gap (~2× slower than dash for fork+exec)
-
-The `/bin/true` case shows a larger gap because swagsh performs `setpgid`/`tcsetpgrp` calls for job control in interactive mode. In non-interactive mode (`-c`), these are skipped — the gap narrows but remains due to signal disposition resets in the child process.
-
 ### Comparison with bash
 
 swagsh is **~40% faster than bash** on all tested workloads, despite being a fraction of bash's feature set. This is primarily because bash's startup does significantly more work (readline init, history loading, completion setup) even for `-c` invocations.
