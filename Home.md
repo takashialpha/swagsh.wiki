@@ -24,7 +24,7 @@ sudo cp target/release/swagsh /usr/local/bin/swagsh
 <h2>Source</h2>
 <p><a href="https://github.com/takashialpha/swagsh">github.com/takashialpha/swagsh</a> — Apache-2.0</p></body></html># swagsh Wiki
 
-Welcome to the **swagsh** wiki — a sleek, high-performance POSIX-compatible shell built in Rust.
+Welcome to the **swagsh** wiki — a sleek, high-performance Linux shell built in Rust.
 
 ---
 
@@ -39,7 +39,7 @@ Welcome to the **swagsh** wiki — a sleek, high-performance POSIX-compatible sh
 
 ## What is swagsh?
 
-swagsh is a shell built from scratch in Rust, targeting POSIX compliance with common bash-ish extensions. It is designed to be fast, correct, and readable — not a bash replacement, but a capable daily driver that starts and runs at near-dash speeds.
+swagsh is a shell built from scratch in Rust, targeting Linux with common bash-ish extensions. It is designed to be fast, correct, and readable — not a bash replacement, but a capable daily driver that starts and runs at near-dash speeds.
 
 ---
 
