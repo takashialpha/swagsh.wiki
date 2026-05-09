@@ -1,5 +1,5 @@
 <html><head></head><body><h1>swagsh Wiki</h1>
-<p>Welcome to the <strong>swagsh</strong> wiki — a sleek, high-performance POSIX-compatible shell built in Rust.</p>
+<p>Welcome to the <strong>swagsh</strong> wiki — a sleek, high-performance Linux shell built in Rust.</p>
 <hr>
 <h2>Pages</h2>
 
