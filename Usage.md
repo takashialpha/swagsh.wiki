@@ -1,32 +1,49 @@
-<html><head></head><body><h1>Usage</h1>
-<h2>Starting swagsh</h2>
-<pre><code class="language-bash"># Interactive REPL
+# Starting `swagsh`
+
+## Interactive REPL
+
+```sh
 swagsh
+```
 
-# Execute a command string directly
+## Execute a command string directly
+
+```sh
 swagsh -c "echo hello world"
+```
 
-# Run a script file
+## Run a script file
+
+```sh
 swagsh script.sh
 swagsh script.sh arg1 arg2 arg3   # $1=$arg1, $2=$arg2, ...
+```
 
-# Syntax check without executing
+## Syntax check without executing
+
+```sh
 swagsh -n script.sh
+```
 
-# Private mode — history is not read or written
+## Private mode — history is not read or written
+
+```sh
 swagsh -P
+```
 
-# Skip config file (~/.swagshrc)
+## Skip config file (`~/.swagshrc`)
+
+```sh
 swagsh -N
-</code></pre>
-<hr>
-<h2>Command Line Flags</h2>
+```
 
-Flag | Long | Description
--- | -- | --
--c CMD |   | Execute command string and exit
--n | --no-execute | Parse only, do not execute
--P | --private | Disable history read/write
--N | --no-config | Skip sourcing config file
+---
 
-</body></html>
+# Command Line Flags
+
+| Flag | Long | Description |
+|---|---|---|
+| `-c CMD` | — | Execute command string and exit |
+| `-n` | `--no-execute` | Parse only, do not execute |
+| `-P` | `--private` | Disable history read/write |
+| `-N` | `--no-config` | Skip sourcing config file |
